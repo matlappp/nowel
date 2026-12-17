@@ -1481,7 +1481,7 @@
 		"Peu importe votre budget ou votre niveau d’énergie, vous n’avez pas à improviser.": "Whatever your budget or energy level, you don't have to wing it.",
 		"Réserver votre machine pour samedi — ou demandez dès maintenant votre soumission gratuite pour un service clé en main !": "Book your machine for Saturday — or request your free quote now for a turnkey service!",
 		"Note : Avant d’entreprendre des travaux de terrassement ou d’excavation sur votre terrain, vérifiez toujours la présence d’infrastructures souterraines auprès d’Info-Excavation afin d’éviter tout bris coûteux ou danger électrique.": "Note: Before starting any grading or excavation work on your property, always check for underground utilities with Info-Excavation to avoid costly damage or electrical hazards.",
-		"L'équipe Nowel à l'œuvre sur une pelouse résidentielle": "The Nowel crew at work on a residential lawn",
+		"Rangée de brouettes en noir et blanc": "A row of wheelbarrows in black and white",
 
 		/* ---- blog/renover-terrain-neglige.html ---- */
 		"Rénover un terrain négligé ou après l'achat d'une maison (Le scénario hybride) | Les Entretiens Nowel": "Renovating a neglected yard or after buying a home (the hybrid scenario) | Les Entretiens Nowel",
@@ -1768,7 +1768,7 @@
 		"Faites affaire avec une équipe locale qui innove concrètement sur le terrain.": "Work with a local team that innovates in the field.",
 		"Contactez-nous dès aujourd’hui pour réserver votre entretien saisonnier — ou passez voir nos spécialistes au comptoir de location pour préparer vos prochains travaux !": "Contact us today to book your seasonal maintenance — or drop by and see our specialists at the rental counter to prepare your upcoming projects!",
 		"Note : L’autonomie et le rendement des systèmes solaires mobiles varient selon l’ensoleillement saisonnier et l’intensité des travaux quotidiens, d’où l’intérêt d’une flotte hybride combinant énergie solaire, batteries et équipements lourds pour les grands chantiers.": "Note: The runtime and performance of mobile solar systems vary with seasonal sunshine and the intensity of daily work, hence the value of a hybrid fleet combining solar energy, batteries and heavy equipment for large jobs.",
-		"L'équipe Nowel et son équipement sur le terrain": "The Nowel team and their equipment in the field",
+		"Technicien qui fixe des panneaux solaires à la perceuse": "Technician securing solar panels with a drill",
 
 		/* ---- blog/immeubles-commerciaux-coproprietes.html ---- */
 		"Immeubles commerciaux, bureaux et copropriétés (Responsabilité & Image de marque) | Les Entretiens Nowel": "Commercial buildings, offices and condominiums (liability & brand image) | Les Entretiens Nowel",
