@@ -9,6 +9,11 @@
 	.service-grid { grid-template-columns: repeat(2, 1fr); }
 	.equip-grid { grid-template-columns: repeat(2, 1fr); }
 	.post-grid { grid-template-columns: repeat(2, 1fr); }
+	.mosaic { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 250px; }
+	.mz-lead.at-right,
+	.mz-lead.at-center { grid-column: span 2; }
+	.mosaic.is-row { grid-template-columns: repeat(2, 1fr); }
+	.mosaic.is-row > :nth-child(3) { grid-column: span 2; }
 	.perks-grid { grid-template-columns: repeat(2, 1fr); }
 	.feature-grid { grid-template-columns: 1fr; }
 }
@@ -87,6 +92,22 @@
 
 	.job { grid-template-columns: auto 1fr; }
 	.job .btn { grid-column: 1 / -1; justify-content: center; }
+	.job.is-expandable summary { grid-template-columns: auto 1fr; gap: 1rem 1.2rem; padding: 1.3rem 1.3rem; }
+	.job-toggle { grid-column: 1 / -1; }
+	.job-perks { padding: 0 1.3rem 1.5rem; }
+
+	.blog-cat .section-head h2 { font-size: min(2.1rem, 7.6vw); overflow-wrap: break-word; }
+	.mosaic,
+	.mosaic.is-row { grid-template-columns: 1fr; grid-auto-rows: minmax(250px, auto); }
+	.mz-lead,
+	.mz-lead.at-right,
+	.mz-lead.at-center,
+	.mz-wide,
+	.mosaic.is-row > :nth-child(3) { grid-column: auto; }
+	.mz-lead { grid-row: span 1; min-height: 340px; }
+	.mz-tall { grid-row: span 1; }
+	.mz-lead .mz-txt { padding: 1.3rem 1.3rem 1.4rem; }
+	.mz-lead .mz-kicker { font-size: 1.6rem; }
 
 	.season-header { align-items: flex-start; flex-direction: column; }
 	.footer-top { grid-template-columns: 1fr; gap: 2rem; }
