@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://www.nowel.ca/</loc>
-		<lastmod>2026-08-25</lastmod>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>1.0</priority>
 	</url>
@@ -26,7 +26,7 @@
 	</url>
 	<url>
 		<loc>https://www.nowel.ca/blog.html</loc>
-		<lastmod>2026-11-04</lastmod>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>weekly</changefreq>
 		<priority>0.7</priority>
 	</url>
@@ -44,7 +44,7 @@
 	</url>
 	<url>
 		<loc>https://www.nowel.ca/carrieres.html</loc>
-		<lastmod>2026-07-13</lastmod>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.6</priority>
 	</url>
@@ -181,44 +181,158 @@
 		<priority>0.8</priority>
 	</url>
 	<url>
-		<loc>https://www.nowel.ca/blog/aeration-ou-dechaumage-au-printemps.html</loc>
-		<lastmod>2026-04-22</lastmod>
+		<loc>https://www.nowel.ca/blog/credit-impot-maintien-domicile.html</loc>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.6</priority>
 	</url>
 	<url>
-		<loc>https://www.nowel.ca/blog/cinq-erreurs-de-tonte.html</loc>
-		<lastmod>2026-05-12</lastmod>
+		<loc>https://www.nowel.ca/blog/subventions-verdissement-arbres.html</loc>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.6</priority>
 	</url>
 	<url>
-		<loc>https://www.nowel.ca/blog/hauteur-de-coupe-ideale.html</loc>
-		<lastmod>2026-05-28</lastmod>
+		<loc>https://www.nowel.ca/blog/efficacite-energetique-paysagement.html</loc>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.6</priority>
 	</url>
 	<url>
-		<loc>https://www.nowel.ca/blog/calendrier-de-fertilisation-quebec.html</loc>
-		<lastmod>2026-06-09</lastmod>
+		<loc>https://www.nowel.ca/blog/subventions-eau-de-pluie.html</loc>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.6</priority>
 	</url>
 	<url>
-		<loc>https://www.nowel.ca/blog/preparer-son-terrain-pour-lhiver.html</loc>
-		<lastmod>2025-09-30</lastmod>
+		<loc>https://www.nowel.ca/blog/deductions-fiscales-plex.html</loc>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.6</priority>
 	</url>
 	<url>
-		<loc>https://www.nowel.ca/blog/tourbe-ou-semences.html</loc>
-		<lastmod>2026-06-18</lastmod>
+		<loc>https://www.nowel.ca/blog/subventions-obnl-cpe-cooperatives.html</loc>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.6</priority>
 	</url>
 	<url>
-		<loc>https://www.nowel.ca/blog/mauvaises-herbes-prevenir.html</loc>
-		<lastmod>2026-06-25</lastmod>
+		<loc>https://www.nowel.ca/blog/deductions-travailleurs-autonomes.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/erreurs-printemps.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/erreurs-ete.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/erreurs-automne.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/erreurs-hiver.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/emottage-sacs-durcis.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/acheter-louer-ou-confier.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/renover-terrain-neglige.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/terrains-en-pente-difficiles.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/valeur-fins-de-semaine.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/home-staging-exterieur.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/bienfaits-environnement.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/essence-inflation-cout-reel.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/equipements-ecologiques-prejuges.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/flotte-hybride-grands-espaces.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/remorque-solaire.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/immeubles-commerciaux-coproprietes.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/municipalites-ecoles-parcs.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/terrains-vacants-amendes.html</loc>
+		<lastmod>2026-12-17</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.6</priority>
+	</url>
+	<url>
+		<loc>https://www.nowel.ca/blog/commerces-avec-terrasse.html</loc>
+		<lastmod>2026-12-17</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.6</priority>
 	</url>

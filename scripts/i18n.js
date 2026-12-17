@@ -65,6 +65,9 @@
 			var tr = translate(v);
 			// On garde les espaces de bord : ils séparent le texte des balises voisines
 			if (tr !== null) node.nodeValue = v.match(/^\s*/)[0] + tr + v.match(/\s*$/)[0];
+			// Espace insécable française devant « : ; ? ! % » juste après un lien
+			// ou un mot en gras (« tourbe</strong>&nbsp;! ») : inutile en anglais
+			if (/^\u00A0[:;?!%]/.test(node.nodeValue)) node.nodeValue = node.nodeValue.slice(1);
 		});
 
 		document.querySelectorAll('[' + ATTRS.join('],[') + ']').forEach(function (el) {
