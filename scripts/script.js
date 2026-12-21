@@ -284,7 +284,7 @@
 	var year = document.getElementById('year');
 	if (year) year.textContent = new Date().getFullYear();
 
-	/* ---- AJAX forms (contact / newsletter) — progressive enhancement ---- */
+	/* ---- AJAX forms (contact) — progressive enhancement ---- */
 	document.querySelectorAll('form[data-ajax]').forEach(function (form) {
 		var status = form.querySelector('.form-status');
 
