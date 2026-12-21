@@ -5,17 +5,17 @@
    ============================================================ */
 
 /* ---------- Fonts ----------
-   Polices de marque : Eveleth (titres) + League Spartan (corps).
-   League Spartan (OFL, libre) remplace Cocogoose Pro trial : une
-   seule police variable couvre toutes les graisses (100 à 900).
-   Pour retrouver le gras de Cocogoose, league-spartan.woff2 est
-   épaissie : son axe wght est remappé (table avar, fontTools) depuis
-   LeagueSpartan-VariableFont_wght.ttf, d'origine. Graisse CSS → rendu :
-   300→520, 400→680, 500→740, 600→800, 700→880, 800→895, 900→900.
-   Garder les font-weight habituels dans le CSS (400 corps, 700 gras).
-   size-adjust grossit League Spartan seule (ses minuscules sont plus
-   petites que celles de Cocogoose) sans toucher aux font-size du CSS.
-   Mulish reste en repli. */
+   Polices de marque : Eveleth (titres) + Poppins (corps).
+   Poppins (OFL, libre) remplace League Spartan (et Cocogoose Pro trial
+   avant elle) : c'est la police gratuite la plus proche de Cocogoose
+   (minuscules hautes, mêmes « a », « g », « y »). Fichiers réduits aux
+   caractères latins (fontTools subset, woff2), licence fonts/Poppins-OFL.txt.
+   Pour garder le gras de Cocogoose, chaque graisse CSS est servie par un
+   fichier plus gras : 100-500 → Poppins Bold, 600-700 → ExtraBold,
+   800-900 → Black. Garder les font-weight habituels dans le CSS
+   (400 corps, 700 gras) et ajuster ici le fichier servi par graisse.
+   size-adjust règle la taille de Poppins seule sans toucher aux
+   font-size du CSS. Mulish reste en repli (et pour « → », absent de Poppins). */
 @font-face {
 	font-display: swap;
 	font-family: 'Eveleth';
@@ -25,11 +25,27 @@
 }
 @font-face {
 	font-display: swap;
-	font-family: 'League Spartan';
+	font-family: 'Poppins';
 	font-style: normal;
-	font-weight: 100 900;
-	src: url('../fonts/league-spartan.woff2') format('woff2');
-	size-adjust: 120%;
+	font-weight: 100 500;
+	src: url('../fonts/poppins-bold.woff2') format('woff2');
+	size-adjust: 95%;
+}
+@font-face {
+	font-display: swap;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 600 700;
+	src: url('../fonts/poppins-extrabold.woff2') format('woff2');
+	size-adjust: 95%;
+}
+@font-face {
+	font-display: swap;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 800 900;
+	src: url('../fonts/poppins-black.woff2') format('woff2');
+	size-adjust: 95%;
 }
 @font-face {
 	font-display: swap;
@@ -68,8 +84,8 @@
 	--shadow: 0 18px 40px -20px rgba(20, 48, 26, 0.32);
 	--shadow-lg: 0 40px 80px -32px rgba(20, 48, 26, 0.42);
 
-	--font-display: 'Eveleth', 'League Spartan', 'Mulish', system-ui, sans-serif;
-	--font-body: 'League Spartan', 'Mulish', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	--font-display: 'Eveleth', 'Poppins', 'Mulish', system-ui, sans-serif;
+	--font-body: 'Poppins', 'Mulish', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
 	--wrap: 1180px;
 	--radius: 16px;
