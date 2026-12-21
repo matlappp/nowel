@@ -1575,14 +1575,6 @@ body.no-scroll { overflow: hidden; }
 .post-card p { font-size: 0.92rem; color: var(--muted); flex: 1; margin-bottom: 1rem; }
 .post-card .more { font-size: 0.8rem; font-weight: 700; color: var(--clay); letter-spacing: 0.04em; }
 
-/* « Le bon moment » : sous-section du blog, une carte par service */
-.bon-moment {
-	margin-top: clamp(4rem, 8vw, 6rem);
-	padding-top: clamp(4rem, 8vw, 6rem);
-	border-top: 1px solid var(--line);
-	scroll-margin-top: 110px;
-}
-
 /* ---- Blog : catégories et mosaïque d'articles (grille « casse-tête »
    inspirée des unes de journaux, coins arrondis du site) ---- */
 .blog-cats {
@@ -1793,7 +1785,7 @@ body.no-scroll { overflow: hidden; }
 	gap: 0.7rem 1.2rem;
 }
 
-/* newsletter strip */
+/* bande d'appel (page Commanditaires) */
 .newsletter {
 	background: var(--paper-2);
 	border: 1px solid var(--line);
@@ -1806,19 +1798,6 @@ body.no-scroll { overflow: hidden; }
 }
 .newsletter h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 0.6rem; }
 .newsletter p { color: var(--muted); }
-.newsletter form { display: flex; gap: 0.7rem; flex-wrap: wrap; }
-.newsletter input {
-	flex: 1;
-	min-width: 200px;
-	padding: 0.95rem 1.1rem;
-	border: 1.5px solid var(--line-strong);
-	border-radius: 100px;
-	font-family: var(--font-body);
-	font-size: 0.95rem;
-	background: var(--card);
-	color: var(--ink);
-}
-.newsletter input:focus { outline: none; border-color: var(--forest); }
 
 /* ============================================================
    CONTACT
